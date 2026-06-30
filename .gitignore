@@ -1,0 +1,14 @@
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+blog.db
+*.db
+.idea/
+.vscode/
+.pytest_cache/
+.env
+.DS_Store
